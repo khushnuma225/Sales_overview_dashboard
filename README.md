@@ -45,9 +45,7 @@ The dashboard highlights several critical performance indicators, including:
 - Actual vs Target sales comparison chart  
 - Profitability and discount impact tracking  
 
----
+## 📊 6. Dashboard Preview
 
-## 📁 Project Structure
-
-6.Dashboard preview
-[![Sales Overview Dashboard Preview]Sales_overview_dashboard.png](https://github.com/khushnuma225/Sales_overview_dashboard/blob/main/Sales_overview_dashboard.png)
+Below is a preview of the Sales Overview Dashboard:
+![Sales Overview Dashboard Preview](https://github.com/khushnuma225/Sales_overview_dashboard/blob/main/Sales_overview_dashboard.png?raw=true)
