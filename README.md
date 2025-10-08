@@ -50,4 +50,4 @@ The dashboard highlights several critical performance indicators, including:
 ## 📁 Project Structure
 
 6.Dashboard preview
-![Sales Overview Dashboard Preview]https://github.com/khushnuma225/Sales_overview_dashboard/blob/main/Sales_overview_dashboard.png
+![Sales Overview Dashboard Preview]Sales_overview_dashboard.png
